@@ -1,0 +1,9 @@
+.next/
+node_modules/
+.env
+.env.local
+prisma/*.db
+prisma/*.db-*
+coverage/
+dist/
+*.log
